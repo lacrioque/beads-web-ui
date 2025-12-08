@@ -57,7 +57,7 @@
 		"vitest-browser-svelte": "^2.0.1"
 	},
 	"dependencies": {
-		"@koa/router": "^14.0.0",
+		"@koa/router": "^15.0.0",
 		"@types/koa": "^3.0.1",
 		"@types/koa-bodyparser": "^4.3.13",
 		"@types/koa-static": "^4.0.4",
